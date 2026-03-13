@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ID Converte</string>
+    <string name="start_url">https://idconverte.lovable.app/</string>
+    <string name="network_error">Não foi possível abrir o site. Verifica a tua ligação à internet.</string>
+</resources>
